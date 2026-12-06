@@ -8,6 +8,10 @@ authors:
 tags:
   - AI Research Assistant
   - Academic Research
+image:
+  caption: "Illustration: three citations all stamped VERIFIED; one leads to the right paper, one to a different paper, and one to nothing."
+  alt_text: "Three document cards, each stamped VERIFIED. An arrow from the first reaches a matching document marked with a check and the words Right paper. An arrow from the second reaches a visibly different document marked with a cross and the words Wrong paper. The third has a dashed line that ends in empty space, labelled No paper."
+  focal_point: Center
 ---
 
 I asked Gemini to write four research notes checking whether some of my PhD research ideas had been tried before. Every reference came back tagged `[VERIFIED]`. When I had Claude look up the 38 links in those notes, only 13 led to the paper being cited. Another 13 led to a different paper, and 12 led nowhere.
@@ -70,7 +74,7 @@ Instructions alone can be ignored or half-followed, so my own setup has layers:
 3. **Decide.** Anything unclear goes into a review queue, shown to me as a simple page where I compare the citation with the registry record and choose.
 4. **Block.** Before research notes or pages on this website can be added to the published or shared copy, a second automated check runs. If a reference is still broken or undecided, the change is refused.
 
-<!-- Image: workflow diagram (workflow.png) goes here. -->
+![Four steps from left to right: Instruct (write the rules), Check (compare with records), Decide (a person settles doubts), Block (open problems stop publishing). An arrow leads from Check back to Instruct, labelled Fix and recheck. A note below reads: Checks identity, not whether the claim is true.](workflow.png "Illustration: the four layers, from written rules to a gate that refuses publication while problems remain open.")
 
 You don't need all four to benefit. The first two are a few lines of text and one command, and that basic check needs only Python. The last two take more of the project's setup, and the review page I use runs on Claude. The review queue and the block are what stop me from skipping the check when I'm in a hurry.
 
