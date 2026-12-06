@@ -50,7 +50,7 @@ Most of these agents read a plain-text instruction file before they start work (
 
 ```text
 When you write or edit anything that cites literature:
-- Give every citation the title of the work, and put it in a list or table.
+- Give every citation the title of the work.
 - Find the work by title and authors, then take its DOI from that record.
   Never write a DOI from memory.
 - Before handing off, run:
@@ -61,7 +61,7 @@ When you write or edit anything that cites literature:
 
 Run the command from the `ai-sandbox/academic-rag-model` folder of the project. It reads Markdown, a simple plain-text document format. You can find the code and setup notes in my [public repository](https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/reference_checker).
 
-One current limitation: the checker reads citations written in lists and tables. A DOI dropped into an ordinary paragraph is not checked. The command above reports it as "unattached," so don't treat a report with unattached IDs as clean.
+It reads any line that contains a DOI, whether the citation sits in a reference list, a table or an ordinary sentence. That matters: while this post was being drafted, we found that the first version skipped ordinary sentences, so a made-up DOI written mid-paragraph sailed through. The command above prints how many DOIs it could not match to a citation, so a clean-looking result is not silently incomplete.
 
 Instructions alone can be ignored or half-followed, so my own setup has layers:
 
