@@ -9,27 +9,15 @@ links:
   - type: site
     icon: brands/github
     label: Source code
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/agent/study_guide
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/agent/study_guide
   - type: site
     icon: brands/github
     label: Quiz guide script
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/agent/rag/generate_quiz_guide.py
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/rag/generate_quiz_guide.py
   - type: site
     icon: brands/github
-    label: Quiz guide status
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/agent/study_guide/2026-10-05-quiz-study-guide-generation-status.md
-  - type: site
-    icon: brands/github
-    label: Baseline recovery status
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/agent/2026-10-05-wald-guide-recovered-generation-status.md
-  - type: site
-    icon: brands/github
-    label: Comparison run
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/agent/2026-10-07-study-guide-comparison-status.md
-  - type: site
-    icon: brands/github
-    label: Microeconomics guide status
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/agent/2026-10-09-microecon-hw4-guide-status.md
+    label: 'Status'
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/study_guide/README.md#status
 tags:
   - Python
   - Study Guides
@@ -87,4 +75,4 @@ In the first econometrics comparison, three draft-only variants were too short a
 
 A subsequent review of one draft accepted 27 of 30 proposals. Applying the review made 18 text edits; other accepted items included advisory notes. The run reduced repetition, repaired headings, and added cross-references. An accepted warning can still leave a mathematical issue unresolved when it calls for investigation rather than supplying a correction.
 
-A later microeconomics guide made the remaining gap clear: comparison against the assignment found missing material and errors the revision pass had missed. That check led to hand repairs. The [comparison report](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/agent/2026-10-07-study-guide-comparison-status.md) and [microeconomics run](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/agent/2026-10-09-microecon-hw4-guide-status.md) record the observations; the [README](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/agent/study_guide/README.md) documents the current workflow. A generated guide still needs that final coverage and correctness review before I rely on it.
+A later microeconomics guide made the remaining gap clear: comparison against the assignment found missing material and errors the revision pass had missed. That check led to hand repairs. The [comparison report](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/study_guide/README.md#status) and [microeconomics run](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/study_guide/README.md#status) record the observations; the [README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/study_guide/README.md) documents the current workflow. A generated guide still needs that final coverage and correctness review before I rely on it.

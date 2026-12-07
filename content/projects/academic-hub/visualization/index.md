@@ -11,11 +11,11 @@ links:
   - type: site
     icon: brands/github
     label: GitHub
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/agent/viz
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/agent/viz
   - type: site
     icon: brands/github
     label: 'Status: Visualization Agent'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/agent/viz/2026-09-02-visualization-agent-status.md
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/viz/README.md#status
 tags:
   - Python
   - LLM / RAG
@@ -54,4 +54,4 @@ The tool executes generated code with a time limit, a separate working directory
 
 Past scripts that ran successfully can be offered as examples to later generation. They stay separate from the prepared templates because successful execution alone does not make an example mathematically correct. Whether that small example store improves results over sustained use remains unmeasured.
 
-Template matching also needs care: "convergence in probability" should not receive a generic series-convergence plot just because both contain the same word. Inspecting what the chart represents remains part of using it. The [README](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/agent/viz/README.md) explains templates, generation, and the execution limits.
+Template matching also needs care: "convergence in probability" should not receive a generic series-convergence plot just because both contain the same word. Inspecting what the chart represents remains part of using it. The [README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/viz/README.md) explains templates, generation, and the execution limits.

@@ -12,11 +12,11 @@ links:
   - type: site
     icon: brands/github
     label: GitHub
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/agent/problem_gen
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/agent/problem_gen
   - type: site
     icon: brands/github
     label: 'Status: Problem Generation'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/agent/problem_gen/2026-09-05-problem-generation-status.md
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/problem_gen/README.md#status
 tags:
   - Python
   - LLM / RAG
@@ -59,4 +59,4 @@ Generation now defaults to Gemini, with API cost. In the September 6, 2026 compa
 
 The second check is another model call, so it can repeat the first call's mistakes. Earlier trials accepted flawed reasoning, including a circular argument. Rejected attempts can be revised within a bounded retry loop, but students still need to inspect the result.
 
-The separately extracted [Problem Corpus](/projects/academic-hub/problem_corpus/) is not yet connected to this generation loop. Current examples come through passage retrieval. The [README](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/agent/problem_gen/README.md) documents that distinction and the generation options.
+The separately extracted [Problem Corpus](/projects/academic-hub/problem_corpus/) is not yet connected to this generation loop. Current examples come through passage retrieval. The [README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/problem_gen/README.md) documents that distinction and the generation options.

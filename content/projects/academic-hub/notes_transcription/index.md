@@ -8,11 +8,11 @@ links:
   - type: site
     icon: brands/github
     label: GitHub
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/pipelines/transcribe_notes
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/pipelines/transcribe_notes
   - type: site
     icon: brands/github
     label: 'Status: Notes Transcription'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/transcribe_notes/2026-08-24-notes-transcription-status.md
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/pipelines/transcribe_notes/README.md#status
 tags:
   - Python
   - LLM / RAG
@@ -56,4 +56,4 @@ Excalidraw saves its SVG images automatically. The canvas path cuts a tall drawi
 
 The current command-line workflow can prepare page images and task cards for a subscription agent, then validate the submitted cards before writing the usual outputs. This is a manual handoff. The metered API path is also available, and search indexing has its own API calls; running the scripts locally does not mean all processing stays on the device.
 
-Supported sources here are PDFs and Excalidraw scenes with exported images. Word-produced PDFs fit the PDF route; native Word documents are a separate conversion task. Most importantly, plausible-looking errors can survive transcription. [Notes Post-Processing](/projects/academic-hub/postprocess_notes/) checks suspicious text against source images afterward, while the [README](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/pipelines/transcribe_notes/README.md) explains the available routes.
+Supported sources here are PDFs and Excalidraw scenes with exported images. Word-produced PDFs fit the PDF route; native Word documents are a separate conversion task. Most importantly, plausible-looking errors can survive transcription. [Notes Post-Processing](/projects/academic-hub/postprocess_notes/) checks suspicious text against source images afterward, while the [README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/pipelines/transcribe_notes/README.md) explains the available routes.

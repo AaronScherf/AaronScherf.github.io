@@ -8,11 +8,11 @@ links:
   - type: site
     icon: brands/github
     label: GitHub
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/pipelines/convert_essays
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/pipelines/convert_essays
   - type: site
     icon: brands/github
     label: 'Status: Research Notes Conversion'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/convert_essays/2026-09-01-research-notes-conversion-status.md
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/pipelines/convert_essays/README.md#status
 image:
   caption: "Illustration: Find a research idea again, with a reference to its place in the note."
   alt_text: "An invented Word research note becomes a searchable passage with a paragraph locator beside an academic paper."
@@ -50,4 +50,4 @@ Reusing the course-material indexer exposed a useful mismatch: its original docu
 
 The early validation used 19 essay and research-note files. After the classification and locator fixes, topic queries could search this collection and Academic Hub together, returning relevant material from the appropriate sources. That is a limited recorded trial, not evidence that every query will find everything relevant.
 
-The converter still works on selected local files. Direct Google Drive ingestion and a complete literature-review workflow are beyond its current interface. [Journal Article Transcription](/projects/ai-research-assistant/journal_article_transcription/) adds papers to the same search infrastructure; the [README](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/pipelines/convert_essays/README.md) documents conversion and indexing options.
+The converter still works on selected local files. Direct Google Drive ingestion and a complete literature-review workflow are beyond its current interface. [Journal Article Transcription](/projects/ai-research-assistant/journal_article_transcription/) adds papers to the same search infrastructure; the [README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/pipelines/convert_essays/README.md) documents conversion and indexing options.

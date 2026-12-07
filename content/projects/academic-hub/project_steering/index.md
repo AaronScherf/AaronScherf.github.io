@@ -9,11 +9,11 @@ links:
   - type: site
     icon: brands/github
     label: Source code
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/tools/project_steering
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/tools/project_steering
   - type: site
     icon: brands/github
     label: Current status
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/academic_hub/2026-10-10-project-steering-status.md
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/tools/project_steering/README.md#status
 tags:
   - Python
   - Project Planning
@@ -46,4 +46,4 @@ The review page also lets me hold a task until a chosen date without changing it
 
 Scanning the list makes no AI or network calls and does not edit the source tracker. AI-generated estimates and assignments can be imported for review, but the software never treats them as approved decisions. Choosing or ranking a task does not start its implementation.
 
-An October 10, 2026 scan accounted for 69 active tasks with no unresolved parsing warnings. That establishes coverage of that list, while the quality of the priorities still depends on the estimates and decisions I supply. Many estimates remained unfinished at that checkpoint. Scans currently run on demand; unattended scheduling is still planned. The [status record](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/academic_hub/2026-10-10-project-steering-status.md) and [README](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/tools/project_steering/README.md) describe the current review rules.
+An October 10, 2026 scan accounted for 69 active tasks with no unresolved parsing warnings. That establishes coverage of that list, while the quality of the priorities still depends on the estimates and decisions I supply. Many estimates remained unfinished at that checkpoint. Scans currently run on demand; unattended scheduling is still planned. The [status record](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/tools/project_steering/README.md#status) and [README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/tools/project_steering/README.md) describe the current review rules.

@@ -13,10 +13,6 @@ links:
     icon: brands/github
     label: GitHub
     url: https://github.com/AaronScherf/compound-shocks-panel
-  - type: site
-    icon: brands/github
-    label: 'Status: Compound Shocks and reprokit'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/compound_shocks/2026-11-06-reprokit-and-panel-status.md
 tags:
   - Python
   - Data fusion

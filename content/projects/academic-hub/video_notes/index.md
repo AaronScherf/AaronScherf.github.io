@@ -11,11 +11,11 @@ links:
   - type: site
     icon: brands/github
     label: GitHub
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/pipelines/generate_video_notes
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/pipelines/generate_video_notes
   - type: site
     icon: brands/github
     label: 'Status: Video Lecture Notes'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/generate_video_notes/2026-09-06-video-lecture-notes-status.md
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/pipelines/generate_video_notes/README.md#status
 tags:
   - Python
   - LLM / RAG
@@ -53,4 +53,4 @@ For an **illustrative output**, a note might organize "Sets and functions" into 
 
 The September 2026 record covers eight videos from a 105-video Math Camp playlist, across two passes. They produced five indexed notes. That establishes a working download-to-note path on a subset, not full-playlist coverage or complete retention of every explanation.
 
-Long groups remain expensive to synthesize on CPU hardware, and the remaining timestamp and grouping issues affect practical review. The [README](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/pipelines/generate_video_notes/README.md) and linked status record distinguish the implemented workflow from those open checks.
+Long groups remain expensive to synthesize on CPU hardware, and the remaining timestamp and grouping issues affect practical review. The [README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/pipelines/generate_video_notes/README.md) and linked status record distinguish the implemented workflow from those open checks.

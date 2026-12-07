@@ -9,11 +9,11 @@ links:
   - type: site
     icon: brands/github
     label: Source code
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/agent/summary_enhance
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/agent/summary_enhance
   - type: site
     icon: brands/github
     label: Status
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/agent/summary_enhance/2026-10-03-summary-enhancement-status.md
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/summary_enhance/README.md#status
 tags:
   - Python
   - Study Guides
@@ -51,4 +51,4 @@ One important distinction is preserved behind the reading text: which paragraphs
 
 Those records support review; they do not establish that every claim follows from its source. The validator checks that source labels exist, and code execution checks the example's arithmetic. A person still needs to inspect the reasoning and interpretation around those calculations.
 
-This is useful when I already have the right sources but need a fuller explanation. Starting a guide from a topic list also requires source selection and drafting, which the broader Study Guide Pipeline handles. The [Summary Enhancement README](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/agent/summary_enhance/README.md) documents the current interface; the linked status record describes earlier implementation and testing.
+This is useful when I already have the right sources but need a fuller explanation. Starting a guide from a topic list also requires source selection and drafting, which the broader Study Guide Pipeline handles. The [Summary Enhancement README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/summary_enhance/README.md) documents the current interface; the linked status record describes earlier implementation and testing.

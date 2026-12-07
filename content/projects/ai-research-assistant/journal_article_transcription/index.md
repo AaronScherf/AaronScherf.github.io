@@ -12,11 +12,11 @@ links:
   - type: site
     icon: brands/github
     label: GitHub
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/pipelines/convert_journal_articles
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/pipelines/convert_journal_articles
   - type: site
     icon: brands/github
     label: 'Status: Journal Article Transcription'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/convert_journal_articles/2026-09-01-journal-article-transcription-status.md
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/pipelines/convert_journal_articles/README.md#status
 tags:
   - Python
   - LLM / RAG
@@ -47,4 +47,4 @@ The older September 2026 trial converted and indexed three distinct papers. A fo
 
 Page references make checking easier, but converted prose cannot preserve everything a figure communicates. Equations, chart labels, and extraction errors still deserve comparison with the PDF.
 
-PDFs can come from [Journal Discovery](/projects/ai-research-assistant/journal_discovery/) or files I add myself. Conversion registers their text with the [Source Indexer](/projects/academic-hub/source_indexer/); [Research Notes Conversion](/projects/ai-research-assistant/research_notes_conversion/) brings Word documents into that same collection. The [current README](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/pipelines/convert_journal_articles/README.md) describes the task-card and API routes.
+PDFs can come from [Journal Discovery](/projects/ai-research-assistant/journal_discovery/) or files I add myself. Conversion registers their text with the [Source Indexer](/projects/academic-hub/source_indexer/); [Research Notes Conversion](/projects/ai-research-assistant/research_notes_conversion/) brings Word documents into that same collection. The [current README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/pipelines/convert_journal_articles/README.md) describes the task-card and API routes.

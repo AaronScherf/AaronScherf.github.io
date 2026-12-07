@@ -11,15 +11,15 @@ links:
   - type: site
     icon: brands/github
     label: GitHub
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/agent/rag
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/agent/rag
   - type: site
     icon: brands/github
     label: Source code
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/agent/rag/tutor_diagnosis.py
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/rag/tutor_diagnosis.py
   - type: site
     icon: brands/github
     label: 'Status: Tutor Diagnosis'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/agent/rag/2026-09-27-tutor-diagnosis-status.md
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/rag/README.md#status
 tags:
   - Python
   - LLM / RAG
@@ -63,4 +63,4 @@ A separate solver receives the question without the tutor's earlier answer or th
 
 Other recorded checks included identifying an intentionally flawed regression argument and producing a hint on a microeconomics problem without a final derivation. Those are limited examples of the workflow, not evidence that feedback will be accurate on every assignment.
 
-Course-scoped logs preserve attempts, hints, feedback, and solution comparisons for later summaries. The [status record](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/agent/rag/2026-09-27-tutor-diagnosis-status.md) describes the trials. This is a set of tools within [RAG Analysis](/projects/academic-hub/rag_analysis/); the separate [Socratic Tutor](/projects/academic-hub/socratic_tutor/) tracks an interactive session and applies different conversation rules.
+Course-scoped logs preserve attempts, hints, feedback, and solution comparisons for later summaries. The [status record](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/rag/README.md#status) describes the trials. This is a set of tools within [RAG Analysis](/projects/academic-hub/rag_analysis/); the separate [Socratic Tutor](/projects/academic-hub/socratic_tutor/) tracks an interactive session and applies different conversation rules.

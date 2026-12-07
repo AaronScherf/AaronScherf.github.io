@@ -8,7 +8,7 @@ links:
   - type: site
     icon: brands/github
     label: GitHub
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/docs/AGENT_ROUTING.md
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/docs/AGENT_ROUTING.md
 tags:
   - LLM / RAG
   - Developer Tools
@@ -30,4 +30,4 @@ The routing instructions live in one shared document, linked from each agent's e
 
 A completed task still needs integration approval. Its handoff identifies what was changed, what was checked, and what remains uncertain. A passing test suite does not establish that two independently sensible changes will work well together.
 
-This remains a convention the participants must follow. Worktrees do not isolate a shared notes vault, an external service, or a sync process. The [routing guide](https://github.com/AaronScherf/ai-sandbox-master/blob/main/docs/AGENT_ROUTING.md) and [worktree procedure](https://github.com/AaronScherf/ai-sandbox-master/blob/main/docs/WORKTREE_WORKFLOW.md) describe the boundaries and approval rules.
+This remains a convention the participants must follow. Worktrees do not isolate a shared notes vault, an external service, or a sync process. The [routing guide](https://github.com/AaronScherf/academic-workspace/blob/main/docs/AGENT_ROUTING.md) and [worktree procedure](https://github.com/AaronScherf/academic-workspace/blob/main/docs/WORKTREE_WORKFLOW.md) describe the boundaries and approval rules.

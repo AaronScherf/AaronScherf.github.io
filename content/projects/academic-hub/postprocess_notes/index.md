@@ -8,11 +8,11 @@ links:
   - type: site
     icon: brands/github
     label: GitHub
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/pipelines/postprocess_notes
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/pipelines/postprocess_notes
   - type: site
     icon: brands/github
     label: 'Status: Notes Postprocessing'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/postprocess_notes/2026-08-27-notes-postprocessing-status.md
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/pipelines/postprocess_notes/README.md#status
 image:
   caption: "Illustration: one ordinary-looking letter can change the meaning of an equation."
   alt_text: "The letter p in extracted text is replaced with a square-root sign after comparison with the source formula."
@@ -55,4 +55,4 @@ Testing across more notes exposed another problem: legitimate mathematical langu
 
 False positives consume review time and image-checking calls. Comparing with an image supplies additional evidence; the model can still misread that evidence or make a bad change. Corrected material therefore needs spot checks rather than being treated as automatically clean.
 
-This tool follows [Notes Transcription](/projects/academic-hub/notes_transcription/) and helps improve material used by the [Source Indexer](/projects/academic-hub/source_indexer/). The [status and validation record](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/postprocess_notes/2026-08-27-notes-postprocessing-status.md) describes the reproduced error and broader precision limits.
+This tool follows [Notes Transcription](/projects/academic-hub/notes_transcription/) and helps improve material used by the [Source Indexer](/projects/academic-hub/source_indexer/). The [status and validation record](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/pipelines/postprocess_notes/README.md#status) describes the reproduced error and broader precision limits.

@@ -31,4 +31,4 @@ Even those nine successes had qualifications. Some proofs used the requested met
 
 A useful next trial would ask for several different exercises on the same skill, then check both their proofs and whether they demand meaningfully different reasoning. The near-duplicate probability problems show why a string of valid verdicts cannot answer that question.
 
-*Retrospective account prepared October 16, 2026, covering the September 6 milestone. The [status record at that revision](https://github.com/AaronScherf/ai-sandbox-master/blob/5c78c2e3d47939869c2f077e1c479d7500dad832/ai-sandbox/academic-rag-model/docs/2026-09-05-problem-generation-status.md) preserves the trials and their limitations. Project links describe the tools as they have developed since.*
+*Retrospective account prepared October 16, 2026, covering the September 6 milestone. The [Status section of the problem-generation README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/problem_gen/README.md#status) describes the trials and their limitations as currently recorded. Project links describe the tools as they have developed since.*

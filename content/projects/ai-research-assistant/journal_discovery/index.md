@@ -11,15 +11,11 @@ links:
   - type: site
     icon: brands/github
     label: GitHub
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/discovery/discover_journal_articles
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/discovery/discover_journal_articles
   - type: site
     icon: brands/github
-    label: 'Status: Journal Discovery (original build)'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/discover_journal_articles/2026-09-01-journal-discovery-status.md
-  - type: site
-    icon: brands/github
-    label: 'Status: Journal Discovery (reliability, classification, validation)'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/discover_journal_articles/2026-10-15-reliability-classification-and-validation-status.md
+    label: 'Status'
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/discovery/discover_journal_articles/README.md#status
 tags:
   - Python
   - Hugging Face
@@ -63,4 +59,4 @@ The downloader tries open-access sources and the configured institutional route.
 
 Two maintenance operations have different authority. The older metadata audit can automatically reconcile mechanical folder and tag differences against its reference data, while flagging title or author mismatches. The newer classification mode uses stored OpenAlex Topics to propose folder and tag decisions for human acceptance. It is not an automatic reading of each paper's argument.
 
-Direct inspection found the 15 accepted disaster papers on topic in that trial; a separate author query accepted six and downloaded one. Those are limited runs. Converted chart descriptions may also omit plotted values, so later search results still need checking against the PDF. The [README](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/discovery/discover_journal_articles/README.md) and linked October status record give the current workflow and evidence.
+Direct inspection found the 15 accepted disaster papers on topic in that trial; a separate author query accepted six and downloaded one. Those are limited runs. Converted chart descriptions may also omit plotted values, so later search results still need checking against the PDF. The [README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/discovery/discover_journal_articles/README.md) and linked October status record give the current workflow and evidence.

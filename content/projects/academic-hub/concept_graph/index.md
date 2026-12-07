@@ -17,7 +17,7 @@ links:
   - type: site
     icon: brands/github
     label: Concept graph pipeline code
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/agent/concept_graph
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/agent/concept_graph
 tags:
   - Learning Tools
 image:

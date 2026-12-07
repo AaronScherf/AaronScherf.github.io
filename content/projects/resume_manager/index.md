@@ -11,15 +11,11 @@ links:
   - type: site
     icon: brands/github
     label: GitHub
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/resume_manager
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/resume_manager
   - type: site
     icon: brands/github
-    label: 'Status: Resume Manager'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/resume_manager/2026-09-09-resume-manager-status.md
-  - type: site
-    icon: brands/github
-    label: 'Status: Resume Manager Tailoring Guidance'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/resume_manager/2026-09-28-resume-manager-tailoring-guidance-status.md
+    label: 'Status'
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/resume_manager/README.md#status
 tags:
   - Python
   - LLM / RAG
@@ -66,4 +62,4 @@ Checks flag possible invented or dropped numbers, repeated openings, similar bul
 
 The September 2026 application trials showed why that matters: a rewrite dropped a financial figure, and another output omitted qualitative guidance despite a clean numeric report. Newer checks cover more of those cases, but word matching and similarity tests can still miss changes in meaning.
 
-Page fitting ranks candidate experience and measures rendered drafts against a target length, so content selection responds to the available space. I still inspect the final PDF for readable layout and omissions. The master remains maintained by hand, and tailoring never submits an application. The [README](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/resume_manager/README.md) explains the current entry points and review outputs.
+Page fitting ranks candidate experience and measures rendered drafts against a target length, so content selection responds to the available space. I still inspect the final PDF for readable layout and omissions. The master remains maintained by hand, and tailoring never submits an application. The [README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/resume_manager/README.md) explains the current entry points and review outputs.

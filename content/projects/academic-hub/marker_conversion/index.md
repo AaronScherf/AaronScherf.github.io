@@ -8,19 +8,11 @@ links:
   - type: site
     icon: brands/github
     label: GitHub
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/pipelines/convert_textbook
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/pipelines/convert_textbook
   - type: site
     icon: brands/github
-    label: 'Status: Textbook Conversion'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/convert_textbook/2026-09-10-textbook-conversion-status.md
-  - type: site
-    icon: brands/github
-    label: 'Status: Chapter Aware Chunking'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/convert_textbook/2026-08-22-chapter-aware-chunking-status.md
-  - type: site
-    icon: brands/github
-    label: 'Status: Image Description'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/convert_textbook/2026-08-23-image-description-status.md
+    label: 'Status'
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/pipelines/convert_textbook/README.md#status
 tags:
   - Python
   - Google Cloud Platform
@@ -74,4 +66,4 @@ The separate figure pass described 764 of 793 candidate images across five books
 
 Before spending GPU time, duplicate checks can reuse an existing conversion. Less certain matches remain subject to review. Recovery from memory failures also has a documented retry and escalation policy, tested separately from the content checks; those tests do not establish reliability across every cloud interruption.
 
-The [conversion README](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/pipelines/convert_textbook/README.md) covers operation and costs. The page's linked status records document the conversion, chapter, and figure trials.
+The [conversion README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/pipelines/convert_textbook/README.md) covers operation and costs. The page's linked status records document the conversion, chapter, and figure trials.

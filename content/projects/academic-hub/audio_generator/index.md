@@ -12,11 +12,11 @@ links:
   - type: site
     icon: brands/github
     label: GitHub
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/audio_generator
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/audio_generator
   - type: site
     icon: brands/github
     label: 'Status: Audio Generator'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/audio_generator/2026-09-09-audio-generator-status.md
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/audio_generator/README.md#status
 tags:
   - Python
   - LLM / RAG
@@ -47,4 +47,4 @@ The September 9, 2026 stress test used one equation-dense, roughly 122,000-chara
 
 The local model tried earlier took about six hours on the same difficult input. Cloud rewriting reduced the wait but introduced API cost. Its speed does not establish that every formula was explained correctly, so the saved narration text provides something to inspect before relying on the audio.
 
-[Summary Enhancement](/projects/academic-hub/summary_enhancement/) and [Study Guide Pipeline](/projects/academic-hub/study_guide_pipeline/) now exist, but an automatic weekly-summary-to-audio workflow is not established. Notes audio is stored with the larger course resources, outside tablet notes sync. The [README](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/audio_generator/README.md) describes current output and regeneration behavior.
+[Summary Enhancement](/projects/academic-hub/summary_enhancement/) and [Study Guide Pipeline](/projects/academic-hub/study_guide_pipeline/) now exist, but an automatic weekly-summary-to-audio workflow is not established. Notes audio is stored with the larger course resources, outside tablet notes sync. The [README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/audio_generator/README.md) describes current output and regeneration behavior.

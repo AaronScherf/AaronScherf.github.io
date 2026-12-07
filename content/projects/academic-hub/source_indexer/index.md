@@ -8,19 +8,11 @@ links:
   - type: site
     icon: brands/github
     label: GitHub
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/core/indexer
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/core/indexer
   - type: site
     icon: brands/github
-    label: 'Status: Source Indexer'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/indexer/2026-08-29-source-indexer-status.md
-  - type: site
-    icon: brands/github
-    label: 'Status: Passage Embeddings'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/indexer/2026-08-29-passage-embeddings-status.md
-  - type: site
-    icon: brands/github
-    label: 'Status: Cross Offering Linkage'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/indexer/2026-10-03-cross-offering-linkage-status.md
+    label: 'Status'
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/core/indexer/README.md#status
 tags:
   - Python
   - LLM / RAG
@@ -76,4 +68,4 @@ A lecture may exist as handwriting alone and as a later version with slides past
 
 Links across different years of a course are another feature. The tool reuses existing document comparisons to identify related material, with uncertain matches held for review. That supports revisiting an older explanation without claiming every note has already been matched correctly.
 
-An early August 2026 checkpoint recorded 30 healthy document cards in one course, with 14 subject labels. Those are historical catalog checks, not current totals or a measure of search accuracy. Dense proofs and narrative notes can still need different passage boundaries. [Corpus Health](/projects/academic-hub/corpus_health/) can report missing or stale outputs, but its available repair is narrowly scoped rather than a general automatic cleanup. The [README](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/core/indexer/README.md) describes the catalog, search, and linking behavior.
+An early August 2026 checkpoint recorded 30 healthy document cards in one course, with 14 subject labels. Those are historical catalog checks, not current totals or a measure of search accuracy. Dense proofs and narrative notes can still need different passage boundaries. [Corpus Health](/projects/academic-hub/corpus_health/) can report missing or stale outputs, but its available repair is narrowly scoped rather than a general automatic cleanup. The [README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/core/indexer/README.md) describes the catalog, search, and linking behavior.

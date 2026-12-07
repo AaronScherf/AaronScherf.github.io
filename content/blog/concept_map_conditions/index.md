@@ -31,4 +31,4 @@ Those checks have limits. A reference can point to a real passage while the expl
 
 What makes the graph promising is the opportunity to ask a precise question at a confusing junction. If I cannot follow an arrow, I can examine the claim, the assumption, and the passage behind it. That gives me a concrete starting point for studying—or for correcting the map itself.
 
-*Retrospective account prepared October 16, 2026, covering the October 15 checkpoint. The [status snapshot](https://github.com/AaronScherf/ai-sandbox-master/blob/730c7c24cea346664a3028312996dd2a2b6efa60/ai-sandbox/academic-rag-model/docs/status/agent/concept_graph/2026-10-15-concept-graph-status.md) records the counts and open checks. The live graph and project pages may have changed since.*
+*Retrospective account prepared October 16, 2026, covering the October 15 checkpoint. The [Status section of the concept graph README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/concept_graph/README.md#status) records the current counts and open checks, which may differ from the October 15 checkpoint. The live graph and project pages may have changed since.*

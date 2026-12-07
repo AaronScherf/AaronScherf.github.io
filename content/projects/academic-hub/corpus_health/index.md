@@ -9,19 +9,11 @@ links:
   - type: site
     icon: brands/github
     label: Source code
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/tools/corpus_health
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/tools/corpus_health
   - type: site
     icon: brands/github
-    label: Capability inventory
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/academic_hub/2026-10-08-corpus-health-capability-inventory.md
-  - type: site
-    icon: brands/github
-    label: Repair adapter decision
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/academic_hub/2026-10-09-corpus-health-apply-first-adapter-decision.md
-  - type: site
-    icon: brands/github
-    label: Implementation and trial status
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/academic_hub/2026-10-09-corpus-health-implementation-retrospective.md
+    label: 'Status'
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/tools/corpus_health/README.md#status
 tags:
   - Python
   - Corpus Maintenance
@@ -66,4 +58,4 @@ The scanner itself makes no model calls or edits to course materials. Repair use
 
 Initial live scans on October 9, 2026 took about 21–28 seconds, but their roughly 305 findings still needed sample review to distinguish genuine gaps from classification mistakes. A daily discovery-only trial was scheduled for October 10–16. An October 16 read-only check found completed reports for several days alongside empty logs for others; the observation period still needs review before claiming reliable daily operation. The scheduled task performs no repairs.
 
-The [implementation and trial record](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/academic_hub/2026-10-09-corpus-health-implementation-retrospective.md) separates fixture tests from live observations. The [README](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/tools/corpus_health/README.md) documents the scan policies and current repair boundary.
+The [implementation and trial record](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/tools/corpus_health/README.md#status) separates fixture tests from live observations. The [README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/tools/corpus_health/README.md) documents the scan policies and current repair boundary.

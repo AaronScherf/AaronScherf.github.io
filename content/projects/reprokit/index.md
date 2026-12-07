@@ -13,10 +13,6 @@ links:
     icon: brands/github
     label: GitHub
     url: https://github.com/AaronScherf/reprokit
-  - type: site
-    icon: brands/github
-    label: 'Status: Compound Shocks and reprokit'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/compound_shocks/2026-11-06-reprokit-and-panel-status.md
 tags:
   - Python
   - Reproducibility
@@ -36,7 +32,7 @@ I started building it while working on my [compound shocks panel](/projects/comp
 ## What I built
 
 - **Source descriptors.** A structured record for each dataset: provider, variables and units, place and time coverage, how access works, reuse terms, and how far the data has been verified. A validator checks that the record is complete and consistent with the project's settings, and that a claim like "verified on real data" has a matching verification note.
-- **Evidence projects.** A second project kind for literature and desk research keeps a source manifest and checks citations against included, verified sources. `verify-sources` checks DOI and OpenAlex identifiers online; `migrate-review` converts an older literature review into a draft manifest for screening.
+- **Evidence projects.** A second project kind for literature and desk research keeps a source manifest and checks citations against included, verified sources. An optional screening tier adds an extraction record for each included source, and `evidence-run` recombines those records with selected sources added or removed (`--only`, `--exclude`) and reports the difference, with no AI calls. `verify-sources` checks DOI and OpenAlex identifiers online; `migrate-review` converts an older literature review into a draft manifest for screening.
 - **`reprokit validate`.** One command that checks all of a project's records and prints a plain explanation for anything missing. It can also warn when a source needs an account but the README does not say how to get the data by hand.
 - **`reprokit quick-check`.** A short self-test on made-up data. It reports PASS or FAIL in ordinary language, with the next command to type, and tells the reader that it does not test the real data.
 - **Run summaries.** A project can write a readable file listing the rows produced, recorded time and memory per step, and checksums for its outputs, so two people can compare their results by comparing fingerprints.

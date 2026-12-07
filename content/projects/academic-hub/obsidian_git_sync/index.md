@@ -8,19 +8,6 @@ image:
   caption: "Illustration: Sync the working notes while keeping large sources separate."
   alt_text: "A tablet and laptop share editable notes while a separate source archive feeds transcription and search."
   focal_point: Center
-links:
-  - type: site
-    icon: brands/github
-    label: GitHub
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/2026-09-21-obsidian-git-sync-status.md
-  - type: site
-    icon: brands/github
-    label: Follow-up notes
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/2026-09-26-obsidian-git-sync-status.md
-  - type: site
-    icon: brands/github
-    label: Source configuration
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/.obsidian
 tags:
   - Git
   - JavaScript
@@ -61,4 +48,4 @@ Customization was another reason I chose this approach. Editing plugin code let 
 
 Fit does not transfer plugin source files, so changes to that customized plugin still need a manual copy to the tablet. The interface-style snippet can sync when explicitly included, but enabling it and other settings may need attention on each device.
 
-Matching handwritten-only notes with later copies containing slides is handled by the [Source Indexer](/projects/academic-hub/source_indexer/). The [sync follow-up](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/2026-09-26-obsidian-git-sync-status.md) and [relocation record](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/superpowers/plans/convert_textbook/2026-09-21-source-asset-relocation.md) distinguish the configuration from the completed archive move.
+Matching handwritten-only notes with later copies containing slides is handled by the [Source Indexer](/projects/academic-hub/source_indexer/). The sync configuration is separate from the completed archive move.

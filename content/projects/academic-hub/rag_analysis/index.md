@@ -8,15 +8,11 @@ links:
   - type: site
     icon: brands/github
     label: GitHub
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/agent/rag
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/agent/rag
   - type: site
     icon: brands/github
-    label: 'Status: Rag Agent'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/agent/rag/2026-08-30-rag-agent-status.md
-  - type: site
-    icon: brands/github
-    label: 'Status: Question Resolver'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/agent/rag/2026-10-03-question-resolver-status.md
+    label: 'Status'
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/rag/README.md#status
 tags:
   - Python
   - LLM / RAG
@@ -67,4 +63,4 @@ Requesting a report also saves the answer as a note with its source references. 
 
 A companion resolver answers question markers in handwritten notes. Its recorded seven-question run included four source-grounded answers and three marked as ungrounded. General answers remain leads to check, and retrieving a handful of passages is too narrow to establish comprehensive coverage of a week's study.
 
-The [README](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/agent/rag/README.md) describes the current interfaces. [Tutor Diagnosis](/projects/academic-hub/tutor_diagnosis/) adds feedback on an attempt; the separate [Socratic Tutor](/projects/academic-hub/socratic_tutor/) manages an ongoing tutoring session.
+The [README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/rag/README.md) describes the current interfaces. [Tutor Diagnosis](/projects/academic-hub/tutor_diagnosis/) adds feedback on an attempt; the separate [Socratic Tutor](/projects/academic-hub/socratic_tutor/) manages an ongoing tutoring session.

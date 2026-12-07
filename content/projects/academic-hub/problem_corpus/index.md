@@ -8,11 +8,11 @@ links:
   - type: site
     icon: brands/github
     label: GitHub
-    url: https://github.com/AaronScherf/ai-sandbox-master/tree/main/ai-sandbox/academic-rag-model/agent/problem_corpus
+    url: https://github.com/AaronScherf/academic-workspace/tree/main/ai-sandbox/academic-rag-model/agent/problem_corpus
   - type: site
     icon: brands/github
     label: 'Status: Problem Corpus Extraction'
-    url: https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/docs/status/agent/problem_corpus/2026-09-06-problem-corpus-extraction-status.md
+    url: https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/problem_corpus/README.md#status
 image:
   caption: "Illustration: Keep the question source and the status of its solution visible."
   alt_text: "An invented practice-question card identifies its source, labels a student attempt as unchecked, and leaves the answer key empty."
@@ -53,4 +53,4 @@ The tool first detects numbered question boundaries, then asks a model to separa
 
 A September 2026 math-camp run produced 196 records from eight problem-set files, with no reported extraction failures. Four slide files had no recognized numbered-question boundaries and were skipped. That is evidence of the run's output, not an accuracy audit of all 196 statements or solutions.
 
-The current tool stops at creating the stored collection. Connecting it to [Problem Generation](/projects/academic-hub/problem_generation/) remains separate work; that generator currently retrieves its own examples. The [README](https://github.com/AaronScherf/ai-sandbox-master/blob/main/ai-sandbox/academic-rag-model/agent/problem_corpus/README.md) explains the output and provenance rules.
+The current tool stops at creating the stored collection. Connecting it to [Problem Generation](/projects/academic-hub/problem_generation/) remains separate work; that generator currently retrieves its own examples. The [README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/agent/problem_corpus/README.md) explains the output and provenance rules.
