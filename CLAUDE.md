@@ -24,7 +24,7 @@ There is no test suite or linter in this repo. Verify changes by running `pnpm r
 
 ## Website landing gate
 
-From the monorepo's `ai-sandbox/academic-rag-model/`, run `python -m tools.land_website check <website-worktree>` before landing a website branch. Show the owner its change ID and wait for approval of that ID. Then run `python -m tools.land_website land <website-worktree> --change-id <id>`; the tool fast-forwards and pushes website `main` after rechecking. Do not hand-merge or push a branch to `main`.
+From the `academic-workspace` repository's `ai-sandbox/academic-rag-model/`, run `python -m tools.land_website check <website-worktree>` before landing a website branch. Show the owner its change ID and wait for approval of that ID. Then run `python -m tools.land_website land <website-worktree> --change-id <id>`; the tool fast-forwards and pushes website `main` after rechecking. Do not hand-merge or push a branch to `main`.
 
 ## CI/deploy has two separate, drifting build paths
 

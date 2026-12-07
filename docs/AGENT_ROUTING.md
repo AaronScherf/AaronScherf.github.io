@@ -25,7 +25,11 @@ Use [CLAUDE.md](../CLAUDE.md) for project commands and content conventions.
 ## Workspace ownership and source material
 
 Use one writer per dedicated task branch/worktree of THIS repository, with
-the IDE rooted there. The outer monorepo's worktree does not isolate this repo.
+the IDE rooted there. A worktree of the outer workspace repository does not isolate this repo.
+Since 2026-12-06 the outer workspace is the public `academic-workspace` repository (formerly
+`ai-sandbox-master`, "the monorepo", now an archive). Older references to the monorepo mean
+that outer repository; check them against its `docs/AGENT_ROUTING.md` ("Repositories in this
+workspace") before following them.
 Use gemini/<task>, codex/<task>, or claude/<task> branches as appropriate.
 
 Before writing/staging, verify git rev-parse --show-toplevel, the current
