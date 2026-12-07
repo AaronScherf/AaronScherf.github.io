@@ -1,6 +1,8 @@
 # Research summary: framing and draft options
 
-Prepared 2026-10-25. Status: the author's final supplied wording is included in the homepage alongside this editorial record. Earlier options and the blended draft remain below for comparison.
+Prepared 2026-10-25. Status: the author's final supplied wording is applied to the homepage in the task worktree. It has not been published. Earlier options and the blended draft remain below for comparison.
+
+Archived 2026-12-07: the homepage draft in that worktree was discarded because later wording on `main` superseded it. This file is kept as a record of the options considered.
 
 ## Scope and source context
 
@@ -8,7 +10,7 @@ The requested audience is both potential Columbia faculty collaborators and cons
 
 Website reference checkout: `C:/Users/theaa/ai-sandbox-master/ai-sandbox/personal-website/AaronScherf.github.io`, at `1da1d21b14bd5eaf18d54bfac8fcfbf3c1615ec0`, with existing uncommitted homepage and author-profile edits read as context. Those edits were not copied or changed. Research reference checkout: outer monorepo at `b128163d664e18b2cd37d4a3abc275b992efb984`; unrelated working changes were left alone. The research folder belongs to that outer repository; the website is a separate Git repository.
 
-The initial draft was prepared in this website repository's `codex/research-blurb-drafts` worktree, based on website main at `1da1d21`. This document is an editorial record outside Hugo's content tree.
+Draft destination: this website repository's `codex/research-blurb-drafts` worktree, based on website main at `1da1d21`. This document is an editorial deliverable outside Hugo's content tree. It has not been published or committed.
 
 Primary research sources, relative to the outer monorepo:
 
@@ -96,8 +98,8 @@ Draft 1 is the recommended starting point for this homepage because the surround
 
 ## Verification and next decision
 
-The research emphasis and past-project claims were checked against the local sources above. Relative project links were checked against existing page bundles. No live research run, causal estimate, faculty relationship, or new project completion is inferred from a planning document. The homepage's My Research text was first updated in the task worktree; the integration change carries that text without changing its other sections, configuration, or source-research files.
+The research emphasis and past-project claims were checked against the local sources above. Relative project links were checked against existing page bundles. No live research run, causal estimate, faculty relationship, or new project completion is inferred from a planning document. The homepage's My Research text is now updated in the task worktree; its other sections, configuration, and source-research files were left alone.
 
-Verification of the applied homepage change confirmed exact agreement with the author's supplied final wording after removing Markdown link markup, agreement with the saved final version, absence of em dashes in the research block, and all three project-page targets. `git diff --check` passed. The initial offline dependency attempt reported `ERR_PNPM_OUTDATED_LOCKFILE`, with existing mismatches for `@tailwindcss/cli`, `@tailwindcss/typography`, and `tailwindcss`; no dependency or lockfile changes were made. During integration, `hugo --minify` and `pagefind --site public` both passed using the already installed site dependencies. Browser rendering was not separately inspected.
+Verification of the applied homepage change confirmed exact agreement with the author's supplied final wording after removing Markdown link markup, agreement with the saved final version, absence of em dashes in the research block, and all three project-page targets. `git diff --check` passed. A production build was not completed: the earlier `pnpm install --offline --frozen-lockfile --ignore-scripts` attempt reported `ERR_PNPM_OUTDATED_LOCKFILE`, with existing mismatches for `@tailwindcss/cli`, `@tailwindcss/typography`, and `tailwindcss`. No dependency or lockfile changes were made. Browser rendering remains unverified; the dependency attempt was not repeated for this further prose revision.
 
-The original four options and the blended draft are preserved for comparison. The author-selected final version is the one carried by the homepage in this integration change.
+The original four options and the blended draft are preserved for comparison. The author-selected final version has been applied locally. Publication remains pending.
