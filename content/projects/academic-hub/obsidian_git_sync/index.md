@@ -15,8 +15,7 @@ params:
   subproject:
     id: obsidian_git_sync
     package: obsidian_git_sync (configuration)
-    code_paths:
-      - ai-sandbox/.obsidian
+    code_paths: []
     readme_path: null
     status_docs:
       - path: ai-sandbox/academic-rag-model/docs/status/2026-09-21-obsidian-git-sync-status.md
