@@ -32,11 +32,11 @@ The result is my simple [Desk Dashboard](https://github.com/AaronScherf/desk-das
 
 Building the app with Codex itself was fairly simple. Qouta Desk already had the infrastructure to check my agent threads for the quota limit info that is sent by each agent, whether I access them from the command line interface or in an IDE agent manager like Zed or IntelliJ. Adding a CPU and RAM tracker to each of my laptops was a simple Windows background process. My main laptop combines the readings with the quotas and serves a web page over my home network, initially built as a simple Node.JS page to visualize everything in simple bar graphs with a dedicated card per laptop or AI subscription. 
 
-[Bar Graph View]
+![Bars compare CPU and RAM use on two laptops. Below, Claude Code, Codex and Gemini show their remaining five-hour and weekly quotas.](desh_dash_bars.jpg)
 
 I added a **Trend** button on either laptop's card to swap the bar graphs with line graphs tracking my computer stats for the last 15 minutes. If I look down and see 95% CPU, I can check whether I just happened to catch a brief spike or whether the computer has been busy for the last quarter of an hour. 
 
-[Trend View]
+![Full-screen line charts show 15 minutes of CPU and RAM use. Both laptops have brief CPU spikes while memory use stays relatively steady.](desk_dash_graph.jpg)
 
 I also added a **Fullscreen** button to hide the Chrome tab header, freeing up the extra space so my tablet can show just the dashboard. I set the Android tablet to kiosk mode in the Developer Options and just leave it plugged in showing the page. I can lock the tablet when I'm away from my desk, then log back in when I sit down and the dashboard is already there.
 
