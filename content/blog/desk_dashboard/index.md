@@ -2,7 +2,7 @@
 title: "Building a Custom Dashboard to Track my Agent Quotas and PC Stats"
 summary: "Avoiding sudden quota timeouts and overloaded RAM using open source tools and an old tablet."
 date: 2026-12-13
-draft: true
+draft: false
 authors:
   - me
 tags:
