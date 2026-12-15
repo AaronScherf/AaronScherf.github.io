@@ -54,6 +54,8 @@ Then I noticed that the bars *did* appear, for about half a second each time I h
 
 Now I can also tap **Trend** on either laptop's card to see the last 15 minutes. If I look down and see 95% CPU, I can check whether I just happened to catch a brief spike or whether the computer has been busy for the last quarter of an hour. To find out *what* it's doing, I still have to look at the processes running on that machine.
 
+Chrome was still taking up a good chunk of the tablet with a row of tabs and an address bar. I only needed the address bar once, when I typed in the address. Now I tap **Fullscreen** and get that space back. Every five seconds the browser replaces just the cards, so I can leave the dashboard up all day and switch between bars and graphs without bringing the tabs back. If I reload the whole page, I have to tap **Fullscreen** again.
+
 ## What happens when I unplug the laptop?
 
 I wanted to leave the tablet running all day. That got a little less convenient when I realized I also had to remember which terminal windows I could close. When the second laptop stopped reporting, I could still see its old numbers on the tablet. Now a laptop that hasn't checked in for 15 seconds shows up as offline, and Windows starts the programs in the background when I sign in.
