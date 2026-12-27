@@ -1,6 +1,6 @@
 ---
-title: "Testing AI Replication of a Research Paper"
-summary: "An agent-led replication of selected crop insurance results in Bangladesh showed where estimates agreed, where the data fell short, and which decisions needed human judgment."
+title: "Testing how ChatGPT Reproduces an Economics Research Paper"
+summary: "Reproducing results from a crop insurance program in Bangladesh helped me better understand reproducibility and transparency in research"
 date: 2026-12-13
 draft: false
 authors:
@@ -19,7 +19,7 @@ The "reproducibility crisis" in economics is becoming increasingly debated as AI
 The computational results were mixed: while the main results were close enough to validate the paper, there were enough discrepancies that judging whether the research was fully "reproduced" was subjective. The main treatment effects showed the same direction and significance, with some small differences in magnitude on the coefficient estimates, but not enough to disqualify the paper. The biggest gap was that the replication file lacked key data on the different treatment magnitudes, preventing any analysis of the secondary results, without any explanation for the missing data. Another issue that prevented more rigorous analysis was the lack of geographic coordinates or village names, so it wasn't possible to corroborate the data with external sources. While omitting geographic details most likely helped protect participants’ privacy, the reasoning was not explained in the replication file.
 
 [Results in brief](https://github.com/AaronScherf/bangladesh-replication-public/blob/381f372dbcaa9a0cf3260605c60885395b5c22f4/results-in-brief.md)
-
+---
 <!--more-->
 
 Reproduction and transparency in economic research has been hotly debated for decades, but recently the advent of AI-powered automated replication has thrust the issue into the spotlight. Headlines about [papers in respected economics journals being retracted](https://cityjournal.substack.com/p/the-font-that-unraveled-an-economics) because AI detected fraudulent data are the tip of a much larger iceberg in the "reproducibility crisis", with increasing shares of published research being "uncovered" as having results which do not follow from the accompanying data and methodology. It seems unlikely, however, that most of these "failures to reproduce" results are due to fraud, even if you take a particularly dim view of the dismal science. As [work by the World Bank's DIME group and other researchers have shown](https://blogs.worldbank.org/en/impactevaluations/how-make-sure-your-research-paper-reproducible-evidence-55-papers-guest-blog-post), reproduction failures are most often caused by simple technical issues: differences in computing environments, results that depend on some random seed variability, or papers using specific output versions. These are obviously very boring reasons, unlike the fabrication of centuries old archival records from Italy, so they don't get as much press, but they drive most of the issues identified in the "crisis" in reproducibility.
