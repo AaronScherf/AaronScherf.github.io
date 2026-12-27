@@ -2,7 +2,7 @@
 title: "Testing AI Replication of a Research Paper"
 summary: "An agent-led replication of selected crop insurance results in Bangladesh showed where estimates agreed, where the data fell short, and which decisions needed human judgment."
 date: 2026-12-13
-draft: true
+draft: false
 authors:
   - me
 tags:
