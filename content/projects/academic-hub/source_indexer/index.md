@@ -1,7 +1,7 @@
 ---
 title: Source Indexer
 date: 2026-08-30
-lastmod: 2026-10-16
+lastmod: 2026-12-28
 summary: "Find relevant course documents and passages, with references that study tools can use and readers can inspect."
 type: academic-hub-project
 links:
@@ -54,6 +54,9 @@ The search catalog has a record for each document, much like a library card with
 
 The [notes](/projects/academic-hub/notes_transcription/) and [textbook](/projects/academic-hub/marker_conversion/) converters register their outputs with the indexer. Search uses document descriptions, subject labels, and numerical representations of meaning to rank related material, then returns excerpts from selected documents. PDF-derived passages can carry page references; Word-derived notes without page markers can use headings or numbered paragraphs instead.
 
+A textbook can have both a whole-book record and chapter records. Chapter summaries can be reviewed and supplied to the indexer ahead of time. During indexing, an unchanged passage can reuse a stored vector. Its saved reference stays stable when its underlying text is unchanged, and the page range includes the PDF page where the passage starts.
+
+Search also groups a book and its chapters together when choosing passages. If the same text matches in both, the chapter provides the more specific reference. A cap on each book's share of results leaves room for other sources when they match the question.
 Several study tools use that foundation:
 
 - [RAG Analysis](/projects/academic-hub/rag_analysis/) retrieves passages for a question and records their references with the answer. [Summary Enhancement](/projects/academic-hub/summary_enhancement/) can reopen the exact passages saved with a study summary to develop it further.

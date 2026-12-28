@@ -1,7 +1,7 @@
 ---
 title: Marker PDF Conversion
 date: 2026-08-19
-lastmod: 2026-10-16
+lastmod: 2026-12-28
 summary: "Convert mathematical textbooks into searchable study material, with chapter structure, figure descriptions, and references back to the book."
 type: academic-hub-project
 links:
@@ -64,6 +64,9 @@ In the recorded four-book check, printed-page labels were recovered for roughly 
 
 The separate figure pass described 764 of 793 candidate images across five books, skipping 29 as decorative. Its derived text leaves the original conversion intact. Descriptions make a chart discoverable but cannot replace examining its axes, values, or visual argument in the source.
 
+Recent work on the converter added fallbacks for damaged PDFs and a way to recover figures that the first pass missed. A reviewer can check proposed crops against the source page. The chapter splitter also accepts a verified heading inside a PDF page. That matters when a scan puts two printed pages in one image and a chapter begins partway through it.
+
+A page can contain text and still have a missing paragraph, a scrambled table, or a wrong symbol. Comparing converted text against the PDF's text layer helps locate some of those errors. For scans and dense mathematics, checking the original page image is still part of the review.
 Before spending GPU time, duplicate checks can reuse an existing conversion. Less certain matches remain subject to review. Recovery from memory failures also has a documented retry and escalation policy, tested separately from the content checks; those tests do not establish reliability across every cloud interruption.
 
 The [conversion README](https://github.com/AaronScherf/academic-workspace/blob/main/ai-sandbox/academic-rag-model/pipelines/convert_textbook/README.md) covers operation and costs. The page's linked status records document the conversion, chapter, and figure trials.
