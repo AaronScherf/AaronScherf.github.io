@@ -10,7 +10,7 @@ tags:
   - AI Research Assistant
 image:
   caption: "Workflow and selected findings from a partial reconstruction using an OpenAI Codex agent. The dry-season rice yield comparison shows the adjusted effect of an insurance offer. Percentages use the published control-group mean, and ≈12% compares the two estimated effects."
-  alt_text: "Workflow diagram showing Codex mapping fields in the deposited data to the published analysis, writing Python code, and comparing estimates. Human review addresses season labels and how to approximate baseline yield. Missing incentive amounts block estimates of how the size of the incentive mattered. The published and reconstructed dry-season rice yield effects are 113 and 127 kg per acre, or 5.5% and 6.1% above the control mean. The reconstructed effect is approximately 12% larger, with the same direction and significance category. Unadjusted production and insurance take-up estimates agree closely, and adjusted production estimates match in direction and significance category."
+  alt_text: "Codex uses the article, public supplement, and deposited CSV to map variables, write and run Python scripts, and compare estimates. Human review addresses season labels and how to approximate baseline yield. Missing incentive amounts block estimates of how the size of the incentive mattered. The published and reconstructed dry-season rice yield effects are 113 and 127 kg per acre, or 5.5% and 6.1% above the control mean. The reconstructed effect is approximately 12% larger, with the same direction and significance category. Unadjusted production and insurance take-up estimates agree closely, and adjusted production estimates match in direction and significance category."
   focal_point: Center
 ---
 
