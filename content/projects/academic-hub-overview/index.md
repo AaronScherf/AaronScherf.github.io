@@ -63,7 +63,7 @@ The common foundation for every course is a collection of materials transcribed 
 
 [RAG Analysis](/projects/academic-hub/rag_analysis/) uses retrieved passages to answer a question with references I can open and check. I can save an answer or a session recap as a study note; [Summary Enhancement](/projects/academic-hub/summary_enhancement/) can return to its recorded passages to develop the explanation further.
 
-[Concept Graph](/projects/academic-hub/concept_graph/) uses the shared source material to map relationships between ideas, including the assumptions that make a conclusion follow. Its first full graph covers part of a microeconomics course. A graph helps trace those dependencies; a guide explains a topic in sequence. Both contain drafted material that needs review.
+[Concept Graph](/projects/academic-hub/concept_graph/) uses the shared source material to map relationships between ideas, including the assumptions that make a conclusion follow. The microeconomics map covers both parts of the course, and a separate map covers econometrics. A graph helps trace those dependencies; a guide explains a topic in sequence. Both contain drafted material that needs review.
 
 ## Study and practice
 

@@ -2,7 +2,7 @@
 title: "Concept Graph"
 summary: "Explore two interactive maps that show how course ideas connect, what those connections depend on, and where to check them in the source material."
 date: 2026-10-11
-lastmod: 2026-11-13
+lastmod: 2026-12-30
 draft: false
 type: academic-hub-project
 links:
@@ -64,10 +64,10 @@ When learning a new subject, we often focus more on the individual concepts rath
 
 **Try the live maps:**
 
-- [Explore the microeconomics concept graph](https://aaronscherf.github.io/microecon-concept-graph/) — follow ideas through a graduate microeconomic theory course.
+- [Explore the microeconomics concept graph](https://aaronscherf.github.io/microecon-concept-graph/) — follow 187 concepts and 360 connections across 16 sections of graduate microeconomic theory. Part B is now live, from the Edgeworth box and welfare theorems through public goods, externalities, and social choice.
 - [Explore the econometrics concept graph](https://aaronscherf.github.io/econometrics-concept-graph-site/) — see how concepts, methods, and assumptions connect in a graduate econometrics course.
 
-Click an idea to read its explanation and see its connections. Click a connection to read what it claims and the condition, if any, that makes it work. If the full map feels crowded, choose a course section to focus on one part at a time.
+In the microeconomics map, choose **Part 2** in the **Part** filter to explore Part B. Directly connected ideas from Part 1 stay visible for context. Select a section heading to read its summary. Try starting with a welfare theorem and following its connections back to the definitions and assumptions it needs. Select a connection to see what it claims, the condition that makes it hold when one is needed, and where to check it in the course material.
 
 I started building these as a study tool, but quickly found that the format is useful for breaking down any large body of information into related themes. I built out an interactive web app using Claude to host the graphs on Github, so that my fellow students could explore them and suggest revisions to the maps or propose new concepts. I hope to expand these to not just other academic courses, but as a broader tool for mapping out complex domains of knowledge.
 
@@ -89,10 +89,10 @@ If you have an interesting idea for how to apply a concept map to a collection o
 
 The maps grow out of my [Academic Hub](https://aaronscherf.github.io/projects/academic-hub-overview/), where I bring together lecture notes, slides, assignments, and textbooks. [Notes Transcription](https://aaronscherf.github.io/projects/academic-hub/notes_transcription/) and [Textbook Conversion](https://aaronscherf.github.io/projects/academic-hub/marker_conversion/) make those materials searchable; the [Source Indexer](https://aaronscherf.github.io/projects/academic-hub/source_indexer/) helps find the passages behind a proposed connection. The same collection also supports my [Study Guide Pipeline](https://aaronscherf.github.io/projects/academic-hub/study_guide_pipeline/), which generates longer form explanations for a specific set of topics.
 
-I used several AI tools and coding pipelines to help read that collection, suggest the ideas and connections worth mapping, and build the interactive web interface. By leveraging my existing corpus of course materials, I was able to ground the initial AI drafts for concepts and connections in the terminology and notation of my own class. With targeted human-in-the-loop review and adversarial agent critique of selected samples, I validated the accuracy of the information against the source files (which stay linked to the summarized claims), then compared the final product with my overall syllabus and lecture notes to confirm it was comprehensive.
+I used several AI tools and coding pipelines to help read that collection, suggest the ideas and connections worth mapping, and build the interactive web interface. By leveraging my existing corpus of course materials, I was able to ground the initial AI drafts for concepts and connections in the terminology and notation of my own class. I compared draft material with the linked course sources in targeted human checks and used a separate AI critic to examine proposed connections. For microeconomics Part B, the critic supported all 201 published connections involving Part B. Those connections are still proposals awaiting human review, and my check for syllabus gaps is still open.
 
 Building a second map taught me that a plausible looking draft can still miss important material. The first econometrics pass omitted an entire topic from the syllabus. Comparing the map with the assigned readings revealed the gap and led to more concepts. It also showed me that different subjects need different kinds of connections: a condition required for an estimate is not quite the same as a premise in a mathematical proof.
 
-Another lesson was to make the map inspectable. A source reference helps me check a claim, but it does not guarantee the claim is right; an AI tool can misunderstand a passage. At the latest documented checkpoints, the concepts and connections in both maps were still proposals awaiting human review. Rather than validate the entire knowledge map myself, I built one more tool to let others review the information in a collaborative way.
+Another lesson was to make the map inspectable. A source reference helps me check a claim, but it does not guarantee the claim is right; an AI tool can misunderstand a passage. I built a review tool into the viewer so classmates can flag claims that need a closer look and suggest what to add.
 
 Anyone viewing the concept graph website can suggest a missing concept, propose a new connection, or comment on something already in the map. The **Submit review** button opens a prepared GitHub issue, which works like an online suggestion form; making the system easier for those without a GitHub account is a work in progress. Then, I can review the submissions (or have another agent go through them first), resolve any conflicting suggestions, and update the published map after deciding which changes to accept. The concept map becomes a living knowledge web that a whole class or team can add to over time!
